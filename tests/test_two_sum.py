@@ -1,4 +1,4 @@
-from learning.two_sum import find_two_sum_indices_on
+from dsa_practise.two_sum import find_two_sum_indices_on
 import pytest
 
 @pytest.mark.parametrize("nums , target ,expected",[
